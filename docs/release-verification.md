@@ -85,7 +85,7 @@ Before changing the registry status from `Candidate` to `Release-grade`:
 4. verify that Section 1 builds the isolated environment (it prints the isolated Python 3.12.12 and the number of
    locked packages), that the runtime cell reports `NOTEBOOK_SOURCE.repository_revision` equal to the revision
    recorded in `metadata.dimer.generated_from`, and that the imported core package versions equal the inline `PINS`
-   (= `pyproject.toml`): `torch==2.14.0`, `transformers==4.57.6`, `tokenizers==0.22.2`, `huggingface-hub==0.36.2`,
+   (= `pyproject.toml`): `torch==2.14.0`, `transformers==5.20.2`, `tokenizers==0.23.3`, `huggingface-hub==1.32.0`,
    `safetensors==0.8.0`, `numpy==2.5.3` (no restart: the kernel's own packages are never replaced);
 5. verify every default-path stage completes:
    - the isolated environment built from the carried hash-locked lock with no GitHub access, and every later cell
