@@ -86,7 +86,7 @@ def test_exactly_two_kernel_cells_and_a_hash_locked_isolated_install(nb: dict) -
         assert needed in install
     assert "_ip.input_transformers_cleanup.append(_route_to_isolated_runtime)" in kernel[1]
     lock = (ROOT / "tutorials" / "requirements-colab.lock.txt").read_text(encoding="utf-8")
-    for pin in ("torch==2.14.0", "transformers==4.57.6", "tokenizers==0.22.2", "numpy==2.5.3", "safetensors==0.8.0", "huggingface-hub==0.36.2"):
+    for pin in ("torch==2.14.0", "transformers==5.20.2", "tokenizers==0.23.3", "numpy==2.5.3", "safetensors==0.8.0", "huggingface-hub==1.32.0"):
         assert pin in lock
     assert "gpt2-text-generation-pipeline (pyproject.toml)" in lock and "ast-audio" not in lock and "esm2" not in lock
 
